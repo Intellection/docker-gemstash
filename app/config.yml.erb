@@ -1,6 +1,7 @@
 :base_path: <%= "#{ENV['GEMSTASH_HOME']}/data" %>
 :cache_type: memory
 :rubygems_url: https://rubygems.org
+:ignore_gemfile_source: true
 :puma_threads: <%= (ENV['GEMSTASH_PUMA_THREADS'] || 16).to_i %>
 :bind: tcp://0.0.0.0:9292
 :protected_fetch: <%= ENV['GEMSTASH_PROTECTED_FETCH'] == 'true' ? 'true' : 'false' %>

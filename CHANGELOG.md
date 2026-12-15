@@ -7,6 +7,8 @@
   redirect (GHSA-xfw4-3v4j-82mr), and the private dependencies API ignoring
   `protected_fetch` (GHSA-7frx-567x-v3r6).
 * Upgrade rack from 3.2.8 to 3.2.9 for security fixes.
+* Set `ignore_gemfile_source: true`, so Gemstash ignores the
+  `X-Gemfile-Source` header and always uses `rubygems_url` for public gems.
 * Gemstash now refuses upstream sources other than `rubygems_url` unless they
   are listed in `:allowed_upstreams`. This image only uses `rubygems_url`, so no
   configuration change is needed.
