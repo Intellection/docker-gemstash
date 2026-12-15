@@ -11,4 +11,4 @@ gem 'pg', '~> 1.6'
 # Gemstash acts as a local RubyGems server, caching copies of gems from
 # RubyGems.org automatically, and eventually letting you push your own private
 # gems as well.
-gem 'gemstash', '~> 2.8'
+gem 'gemstash', '~> 2.9'
